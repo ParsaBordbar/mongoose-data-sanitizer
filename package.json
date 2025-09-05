@@ -1,0 +1,37 @@
+{
+  "name": "mongoose-data-sanitizer",
+  "version": "1.0.0",
+  "description": "A sanitizer plugin that makes sure the input is in UTF-8 format",
+  "keywords": [
+    "mongoose",
+    "mongodb",
+    "express",
+    "js",
+    "node"
+  ],
+  "homepage": "https://github.com/ParsaBordbar/mongoose-data-sanitizer#readme",
+  "bugs": {
+    "url": "https://github.com/ParsaBordbar/mongoose-data-sanitizer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ParsaBordbar/mongoose-data-sanitizer"
+  },
+  "license": "ISC",
+  "author": "ParsaBordbar",
+  "main": "dist/index.js",
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "ts-node test/sanitizerTest.ts"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^24.3.1",
+    "mongodb-memory-server": "^10.2.0",
+    "mongoose": "^8.18.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
